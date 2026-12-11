@@ -23,6 +23,14 @@
   <img src="assets/awesome-vla-wam-hero-cartoon.png" alt="Cartoon robot arm surrounded by four research directions: agentic robotics, world action models, VLA failure detection and correction, and efficient VLA." width="880">
 </p>
 
+<h2 align="center">🤖 <a href="https://github.com/wangskyone/Daily-RUA">Daily RUA · Robot-Use Agent Papers</a></h2>
+
+<p align="center">
+  🧠 Robot LLM training &nbsp; · &nbsp; 🧪 Benchmarks &amp; data &nbsp; · &nbsp; 🦾 Action &amp; control &nbsp; · &nbsp; ⚡ Efficiency &amp; latency
+</p>
+
+<p align="center"><strong><a href="https://github.com/wangskyone/Daily-RUA#latest-papers">Browse the latest papers in each track →</a></strong></p>
+
 ## Contents
 
 <table>
@@ -31,6 +39,7 @@
       <br>
       <p><a href="#agentic-robotics-new-trend"><img src="assets/icons/agentic-robotics.svg" width="48" height="48" alt="Agentic Robotics"></a></p>
       <h3>01 · Agentic Robotics</h3>
+      <p><strong>📚 <a href="https://github.com/wangskyone/Daily-RUA#latest-papers">Daily RUA · Latest robot-use agent papers →</a></strong></p>
       <p>Long-horizon embodied agents, planning, memory, tools, and skill orchestration.</p>
       <p><a href="#agentic-robotics-new-trend"><strong>Explore papers →</strong></a> &nbsp; · &nbsp; <a href="AGENTIC_ROBOTICS.md">Full archive</a></p>
     </td>
@@ -118,8 +127,6 @@ the arXiv identifiers in this README with
 ![Updated](https://img.shields.io/badge/Updated-2026--12--09-7D5CC6?style=flat-square&labelColor=253449)
 
 [Browse the full archive →](AGENTIC_ROBOTICS.md)
-
-**Related collection · [Daily RUA](https://github.com/wangskyone/Daily-RUA)** tracks robot-use agent papers daily, covering harness-based and native action training, benchmarks and data pipelines, motion control, and deployment latency.
 
 This emerging line treats robot foundation models as components inside a
 broader embodied-agent loop. Papers belong here only when the agent layer is
