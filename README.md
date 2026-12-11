@@ -119,6 +119,8 @@ the arXiv identifiers in this README with
 
 [Browse the full archive →](AGENTIC_ROBOTICS.md)
 
+**Related collection · [Daily RUA](https://github.com/wangskyone/Daily-RUA)** tracks robot-use agent papers daily, covering harness-based and native action training, benchmarks and data pipelines, motion control, and deployment latency.
+
 This emerging line treats robot foundation models as components inside a
 broader embodied-agent loop. Papers belong here only when the agent layer is
 central to coordinating physical multi-step execution through planning,
