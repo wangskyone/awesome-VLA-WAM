@@ -124,7 +124,7 @@ the arXiv identifiers in this README with
 
 ## Agentic Robotics (New Trend)
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--12-7D5CC6?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--13-7D5CC6?style=flat-square&labelColor=253449)
 
 [Browse the full archive →](AGENTIC_ROBOTICS.md)
 
@@ -136,6 +136,7 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 
 | Paper | Title | Links | Relevance |
 | :--- | :--- | :--- | :---: |
+| **PhysHow** | PhysHow: Grounding Procedural Knowledge into Physical Experience. | [arXiv](https://arxiv.org/abs/2612.17324) · [Project](https://physhow.github.io/) | ⭐⭐⭐ |
 | **PyRUA-Coder 1.0** | PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent. | [arXiv](https://arxiv.org/abs/2612.17172) · [Project](https://dagroup-pku.github.io/PyRUA-Lean/coder/) · [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder) | ⭐⭐⭐ |
 | **CoEvoDAgger** | CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation. | [arXiv](https://arxiv.org/abs/2612.13474) | ⭐⭐⭐ |
 | **Agentic Data Curation** | Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates. | [arXiv](https://arxiv.org/abs/2612.06252) · [Code](https://github.com/XinyueZhuXY/agentic-data-curation) | ⭐⭐⭐ |
@@ -145,7 +146,6 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 | **FineDex** | FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation. | [arXiv](https://arxiv.org/abs/2611.34884) · [Project](https://finedex.github.io/) · [Code](https://github.com/zyjOrz/FineDex) | ⭐⭐⭐ |
 | **PyRUA-Dex** | PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents. | [arXiv](https://arxiv.org/abs/2611.33144) · [Project](https://vme0522.github.io/PyRUA-Dex/) · [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/dex) | ⭐⭐⭐ |
 | **ACAP** | ACAP: Asynchronous Coding Agents for Efficient Robot Control. | [arXiv](https://arxiv.org/abs/2611.31205) · [Project](https://projects.zxhezexin.com/acap/) | ⭐⭐⭐ |
-| **EvoTER** | EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection. | [arXiv](https://arxiv.org/abs/2611.27797) · [Project](https://evoter-project.github.io/) | ⭐⭐⭐ |
 
 <p align="right"><a href="#contents">↑ Back to contents</a></p>
 
