@@ -192,9 +192,9 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 
 | Paper | Title | Links | Relevance |
 | :--- | :--- | :--- | :---: |
+| **I-WAM** | I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens. | [arXiv](https://arxiv.org/abs/2612.21000) · [Project](https://primorlee.github.io/I-WAM/) · [Code](https://github.com/primorLee/I-WAM) | ⭐⭐⭐ |
 | **TouchCompass** | Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation. | [arXiv](https://arxiv.org/abs/2612.13532) · [Project](https://bl9cksheep.github.io/touch-in-the-loop/) · [Code](https://github.com/bl9cksheep/touch-in-the-loop-code) | ⭐⭐⭐ |
 | **JEV-WAM** | JEV-WAM: In-Context Learning from Human Ego Demonstrations. | [arXiv](https://arxiv.org/abs/2612.09104) · [Project](https://primorlee.github.io/JEV-WAM/) · [Code](https://github.com/primorLee/JEV-WAM) | ⭐⭐⭐ |
-| **I-WAM** | I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens. | [Project](https://primorlee.github.io/I-WAM/) · [Code](https://github.com/primorLee/I-WAM) | ⭐⭐⭐ |
 | **WAX** | WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning. | [arXiv](https://arxiv.org/abs/2612.06185) | ⭐⭐⭐ |
 | **WVP** | Wrist-Camera Video Diffusion as Generalizable Robot Policies. | [arXiv](https://arxiv.org/abs/2611.31079) · [Project](https://wrist-video-policy.github.io/) | ⭐⭐⭐ |
 | **Ego4Gen** | Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface. | [arXiv](https://arxiv.org/abs/2611.27513) | ⭐⭐⭐ |
