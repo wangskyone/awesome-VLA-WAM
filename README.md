@@ -124,7 +124,7 @@ the arXiv identifiers in this README with
 
 ## Agentic Robotics (New Trend)
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--13-7D5CC6?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--16-7D5CC6?style=flat-square&labelColor=253449)
 
 [Browse the full archive →](AGENTIC_ROBOTICS.md)
 
@@ -136,6 +136,7 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 
 | Paper | Title | Links | Relevance |
 | :--- | :--- | :--- | :---: |
+| **RehearseBot** | RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation. | [arXiv](https://arxiv.org/abs/2612.24939) · [Project](https://rehearsebot.github.io/) | ⭐⭐⭐ |
 | **PhysHow** | PhysHow: Grounding Procedural Knowledge into Physical Experience. | [arXiv](https://arxiv.org/abs/2612.17324) · [Project](https://physhow.github.io/) | ⭐⭐⭐ |
 | **PyRUA-Coder 1.0** | PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent. | [arXiv](https://arxiv.org/abs/2612.17172) · [Project](https://dagroup-pku.github.io/PyRUA-Lean/coder/) · [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder) | ⭐⭐⭐ |
 | **CoEvoDAgger** | CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation. | [arXiv](https://arxiv.org/abs/2612.13474) | ⭐⭐⭐ |
@@ -145,7 +146,6 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 | **BeliefAct** | Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments. | [arXiv](https://arxiv.org/abs/2611.37955) · [Project](https://belief-act.github.io/) · [Code](https://github.com/andyhandsom6/BeliefAct) | ⭐⭐⭐ |
 | **FineDex** | FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation. | [arXiv](https://arxiv.org/abs/2611.34884) · [Project](https://finedex.github.io/) · [Code](https://github.com/zyjOrz/FineDex) | ⭐⭐⭐ |
 | **PyRUA-Dex** | PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents. | [arXiv](https://arxiv.org/abs/2611.33144) · [Project](https://vme0522.github.io/PyRUA-Dex/) · [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/dex) | ⭐⭐⭐ |
-| **ACAP** | ACAP: Asynchronous Coding Agents for Efficient Robot Control. | [arXiv](https://arxiv.org/abs/2611.31205) · [Project](https://projects.zxhezexin.com/acap/) | ⭐⭐⭐ |
 
 <p align="right"><a href="#contents">↑ Back to contents</a></p>
 
@@ -169,7 +169,7 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 
 ## World Action Models
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--12-1FA7A3?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--16-1FA7A3?style=flat-square&labelColor=253449)
 
 [Browse the full archive →](WORLD_ACTION_MODELS.md)
 
@@ -188,10 +188,11 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 
 ### Video-Generation-Based WAM
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--09-1FA7A3?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--16-1FA7A3?style=flat-square&labelColor=253449)
 
 | Paper | Title | Links | Relevance |
 | :--- | :--- | :--- | :---: |
+| **Sage-DexMan** | Grounding Dexterous World Action Models in Physical Representations. | [arXiv](https://arxiv.org/abs/2612.24998) | ⭐⭐⭐ |
 | **TouchCompass** | Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation. | [arXiv](https://arxiv.org/abs/2612.13532) · [Project](https://bl9cksheep.github.io/touch-in-the-loop/) · [Code](https://github.com/bl9cksheep/touch-in-the-loop-code) | ⭐⭐⭐ |
 | **WAX** | WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning. | [arXiv](https://arxiv.org/abs/2612.06185) | ⭐⭐⭐ |
 | **WVP** | Wrist-Camera Video Diffusion as Generalizable Robot Policies. | [arXiv](https://arxiv.org/abs/2611.31079) · [Project](https://wrist-video-policy.github.io/) | ⭐⭐⭐ |
@@ -201,7 +202,6 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 | **CLAP** | CLAP: Cross-Embodiment Video World Models are Zero-Shot Physical Simulators. | [arXiv](https://arxiv.org/abs/2608.27406) · [Project](https://omni-clap.github.io/) | ⭐⭐⭐ |
 | **TacPAC** | TacPAC: Tactile Prediction and Real-Time Action Correction in World-Action Models for Contact-Rich Manipulation. | [arXiv](https://arxiv.org/abs/2609.05266) · [Code](https://github.com/LogosRoboticsGroup/TacPAC) | ⭐⭐⭐ |
 | **SV-WAM** | SV-WAM: An Efficient Surround-View World-Action Model for End-to-End Autonomous Driving. | [arXiv](https://arxiv.org/abs/2609.03602) | ⭐⭐⭐ |
-| **SA-WAM** | Spatially Aware World Action Model via Geometric Latent Diffusion. | [arXiv](https://arxiv.org/abs/2609.02531) | ⭐⭐⭐ |
 
 ### VLM-Based WAM
 
@@ -256,7 +256,7 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 
 ## VLA Failure Detection and Correction
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--12-E16A5C?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--16-E16A5C?style=flat-square&labelColor=253449)
 
 [Browse the full archive →](VLA_FAILURE_DETECTION_AND_CORRECTION.md)
 
@@ -266,6 +266,7 @@ self-evaluation, or policy/world-model co-improvement.
 
 | Paper | Title | Links | Relevance |
 | :--- | :--- | :--- | :---: |
+| **ExTra** | Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors. | [arXiv](https://arxiv.org/abs/2612.24864) | ⭐⭐⭐ |
 | **TouchMeter** | TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events. | [arXiv](https://arxiv.org/abs/2612.17163) · [Project](https://zijian-wu.github.io/TouchMeter/) | ⭐⭐⭐ |
 | **LeapBot-CE** | LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models. | [arXiv](https://arxiv.org/abs/2612.13438) | ⭐⭐⭐ |
 | **WAIT** | Introspective Features for Failure Prediction in Vision-Language-Action Models. | [arXiv](https://arxiv.org/abs/2612.06308) | ⭐⭐⭐ |
@@ -275,7 +276,6 @@ self-evaluation, or policy/world-model co-improvement.
 | **Cairn** | Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs. | [arXiv](https://arxiv.org/abs/2611.34914) | ⭐⭐⭐ |
 | **β-Data** | Exploratory Midtraining for Robot Policies. | [arXiv](https://arxiv.org/abs/2611.33130) · [Project](https://kshitiz-1225.github.io/exploratory-midtraining-robot-policies/) | ⭐⭐⭐ |
 | **EmboEagle** | EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation. | [arXiv](https://arxiv.org/abs/2611.31173) · [Code](https://github.com/Markus-xu/EmboEagle) | ⭐⭐⭐ |
-| **GAC** | Generalist Action Critic: Harnessing Frontier Models in Autonomous Driving. | [arXiv](https://arxiv.org/abs/2611.27804) · [Project](https://yanyunn.github.io/GAC/) | ⭐⭐⭐ |
 
 <p align="right"><a href="#contents">↑ Back to contents</a></p>
 
@@ -283,7 +283,7 @@ self-evaluation, or policy/world-model co-improvement.
 
 ## Efficient VLA
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--12-3F88D6?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--16-3F88D6?style=flat-square&labelColor=253449)
 
 [Browse the full archive →](EFFICIENT_VLA.md)
 
@@ -308,10 +308,11 @@ self-evaluation, or policy/world-model co-improvement.
 
 ### Tokenization, Fine-Tuning, and Deployment-Friendly VLAs
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--12-3F88D6?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--16-3F88D6?style=flat-square&labelColor=253449)
 
 | Paper | Title | Links | Relevance |
 | :--- | :--- | :--- | :---: |
+| **TSV** | Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time. | [arXiv](https://arxiv.org/abs/2612.24688) | ⭐⭐⭐ |
 | **WM4VLA** | Real-Time VLAs with World Model Foresight. | [arXiv](https://arxiv.org/abs/2612.17132) · [Project](https://wm4vla.github.io) · [Code](https://github.com/ky-ji/WM4VLA) | ⭐⭐⭐ |
 | **vla-hip** | vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics. | [arXiv](https://arxiv.org/abs/2612.13120) · [Project](https://rocpai-forge.github.io/vla-hip/) · [Code](https://github.com/rocPAI-Forge/vla-hip) | ⭐⭐⭐ |
 | **Trailblazer** | Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs. | [arXiv](https://arxiv.org/abs/2612.01806) | ⭐⭐⭐ |
@@ -321,7 +322,6 @@ self-evaluation, or policy/world-model co-improvement.
 | **FastRoverVLA** | FastRoverVLA: Fast Vision-Language-Action Execution for Off-Road Autonomous Driving. | [arXiv](https://arxiv.org/abs/2611.26242) · [Project](https://adept-org.github.io/FastRoverVLA/) · [Code](https://github.com/ADEPT-ORG/FastRoverVLA) | ⭐⭐⭐ |
 | **RoboMorpher** | RoboMorpher: Scaling Robot Morphology Representations for Cross-Embodiment Action Prediction. | [arXiv](https://arxiv.org/abs/2611.24816) · [Project](https://robomorpher.github.io/) | ⭐⭐⭐ |
 | **VSpark** | VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models. | [arXiv](https://arxiv.org/abs/2611.22666) | ⭐⭐⭐ |
-| **SALA** | SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models. | [arXiv](https://arxiv.org/abs/2611.17110) · [Project](https://sala-vla.github.io/) | ⭐⭐⭐ |
 
 <p align="right"><a href="#contents">↑ Back to contents</a></p>
 
