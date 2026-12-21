@@ -124,7 +124,7 @@ the arXiv identifiers in this README with
 
 ## Agentic Robotics (New Trend)
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--18-7D5CC6?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--21-7D5CC6?style=flat-square&labelColor=253449)
 
 [Browse the full archive →](AGENTIC_ROBOTICS.md)
 
@@ -136,6 +136,7 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 
 | Paper | Title | Links | Relevance |
 | :--- | :--- | :--- | :---: |
+| **ResetBot** | Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis. | [arXiv](https://arxiv.org/abs/2612.31359) | ⭐⭐⭐ |
 | **Safety Handshakes** | Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems. | [arXiv](https://arxiv.org/abs/2612.27056) | ⭐⭐⭐ |
 | **RehearseBot** | RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation. | [arXiv](https://arxiv.org/abs/2612.24939) · [Project](https://rehearsebot.github.io/) | ⭐⭐⭐ |
 | **PhysHow** | PhysHow: Grounding Procedural Knowledge into Physical Experience. | [arXiv](https://arxiv.org/abs/2612.17324) · [Project](https://physhow.github.io/) | ⭐⭐⭐ |
@@ -145,7 +146,6 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 | **WASD** | WASD: Writing Agents Steer Dreams. | [arXiv](https://arxiv.org/abs/2612.02446) · [Project](https://wasd-tasl.github.io/) | ⭐⭐⭐ |
 | **Harness²** | Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation. | [arXiv](https://arxiv.org/abs/2611.41846) · [Project](https://galaxygeneralrobotics.github.io/Harness-2/) | ⭐⭐⭐ |
 | **BeliefAct** | Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments. | [arXiv](https://arxiv.org/abs/2611.37955) · [Project](https://belief-act.github.io/) · [Code](https://github.com/andyhandsom6/BeliefAct) | ⭐⭐⭐ |
-| **FineDex** | FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation. | [arXiv](https://arxiv.org/abs/2611.34884) · [Project](https://finedex.github.io/) · [Code](https://github.com/zyjOrz/FineDex) | ⭐⭐⭐ |
 
 <p align="right"><a href="#contents">↑ Back to contents</a></p>
 
@@ -169,7 +169,7 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 
 ## World Action Models
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--18-1FA7A3?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--21-1FA7A3?style=flat-square&labelColor=253449)
 
 [Browse the full archive →](WORLD_ACTION_MODELS.md)
 
@@ -222,10 +222,11 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 
 ### Efficient Inference for WAMs
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--03-1FA7A3?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--21-1FA7A3?style=flat-square&labelColor=253449)
 
 | Paper | Title | Links | Relevance |
 | :--- | :--- | :--- | :---: |
+| **PSF** | Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs. | [arXiv](https://arxiv.org/abs/2612.30683) · [Code](https://github.com/ZYT-AIM/PSF) | ⭐⭐⭐ |
 | **SpeedWAM** | SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation. | [arXiv](https://arxiv.org/abs/2612.02078) · [Project](https://speedwam.github.io/) | ⭐⭐⭐ |
 | **DINO-WAM** | DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space. | [arXiv](https://arxiv.org/abs/2611.41489) · [Project](https://davoodsz.github.io/DINO-WAM.github.io/) | ⭐⭐⭐ |
 | **Parvulus** | Parvulus: A 10M-Scale World Action Model for Robot Manipulation. | [arXiv](https://arxiv.org/abs/2611.37870) · [Project](https://aasivas.github.io/Parvulus/) · [Code](https://github.com/aasivas/Parvulus) | ⭐⭐⭐ |
@@ -256,7 +257,7 @@ self-improvement; pure navigation-only or VLN policies are out of scope.
 
 ## VLA Failure Detection and Correction
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--18-E16A5C?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--21-E16A5C?style=flat-square&labelColor=253449)
 
 [Browse the full archive →](VLA_FAILURE_DETECTION_AND_CORRECTION.md)
 
@@ -266,6 +267,7 @@ self-evaluation, or policy/world-model co-improvement.
 
 | Paper | Title | Links | Relevance |
 | :--- | :--- | :--- | :---: |
+| **AuroRUA** | AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning. | [arXiv](https://arxiv.org/abs/2612.31345) · [Project](https://auro-rua.github.io/) | ⭐⭐⭐ |
 | **StreamRUA** | StreamRUA: Full-Duplex Streaming Robot-Use Agents. | [arXiv](https://arxiv.org/abs/2612.26902) · [Code](https://github.com/synsis/StreamRUA) | ⭐⭐⭐ |
 | **ExTra** | Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors. | [arXiv](https://arxiv.org/abs/2612.24864) | ⭐⭐⭐ |
 | **TouchMeter** | TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events. | [arXiv](https://arxiv.org/abs/2612.17163) · [Project](https://zijian-wu.github.io/TouchMeter/) | ⭐⭐⭐ |
@@ -275,7 +277,6 @@ self-evaluation, or policy/world-model co-improvement.
 | **Robot-to-Robot VLA Transfer** | Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections. | [arXiv](https://arxiv.org/abs/2611.41730) | ⭐⭐⭐ |
 | **COMPASS** | COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields. | [arXiv](https://arxiv.org/abs/2611.37941) · [Project](https://compass-field.github.io/) · [Code](https://github.com/compass-field/compass) | ⭐⭐⭐ |
 | **Cairn** | Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs. | [arXiv](https://arxiv.org/abs/2611.34914) | ⭐⭐⭐ |
-| **β-Data** | Exploratory Midtraining for Robot Policies. | [arXiv](https://arxiv.org/abs/2611.33130) · [Project](https://kshitiz-1225.github.io/exploratory-midtraining-robot-policies/) | ⭐⭐⭐ |
 
 <p align="right"><a href="#contents">↑ Back to contents</a></p>
 
@@ -283,7 +284,7 @@ self-evaluation, or policy/world-model co-improvement.
 
 ## Efficient VLA
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--18-3F88D6?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--21-3F88D6?style=flat-square&labelColor=253449)
 
 [Browse the full archive →](EFFICIENT_VLA.md)
 
@@ -308,10 +309,11 @@ self-evaluation, or policy/world-model co-improvement.
 
 ### Tokenization, Fine-Tuning, and Deployment-Friendly VLAs
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--16-3F88D6?style=flat-square&labelColor=253449)
+![Updated](https://img.shields.io/badge/Updated-2026--12--21-3F88D6?style=flat-square&labelColor=253449)
 
 | Paper | Title | Links | Relevance |
 | :--- | :--- | :--- | :---: |
+| **Flow-GRO** | Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models. | [arXiv](https://arxiv.org/abs/2612.30686) | ⭐⭐⭐ |
 | **TSV** | Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time. | [arXiv](https://arxiv.org/abs/2612.24688) | ⭐⭐⭐ |
 | **WM4VLA** | Real-Time VLAs with World Model Foresight. | [arXiv](https://arxiv.org/abs/2612.17132) · [Project](https://wm4vla.github.io) · [Code](https://github.com/ky-ji/WM4VLA) | ⭐⭐⭐ |
 | **vla-hip** | vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics. | [arXiv](https://arxiv.org/abs/2612.13120) · [Project](https://rocpai-forge.github.io/vla-hip/) · [Code](https://github.com/rocPAI-Forge/vla-hip) | ⭐⭐⭐ |
@@ -321,7 +323,6 @@ self-evaluation, or policy/world-model co-improvement.
 | **LS-MBPO** | Efficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models. | [arXiv](https://arxiv.org/abs/2611.27645) | ⭐⭐⭐ |
 | **FastRoverVLA** | FastRoverVLA: Fast Vision-Language-Action Execution for Off-Road Autonomous Driving. | [arXiv](https://arxiv.org/abs/2611.26242) · [Project](https://adept-org.github.io/FastRoverVLA/) · [Code](https://github.com/ADEPT-ORG/FastRoverVLA) | ⭐⭐⭐ |
 | **RoboMorpher** | RoboMorpher: Scaling Robot Morphology Representations for Cross-Embodiment Action Prediction. | [arXiv](https://arxiv.org/abs/2611.24816) · [Project](https://robomorpher.github.io/) | ⭐⭐⭐ |
-| **VSpark** | VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models. | [arXiv](https://arxiv.org/abs/2611.22666) | ⭐⭐⭐ |
 
 <p align="right"><a href="#contents">↑ Back to contents</a></p>
 
